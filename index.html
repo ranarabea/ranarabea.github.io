@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  /* theme before first paint: saved choice, ?theme=, otherwise the dark workshop */
+  (function(){try{var q=new URLSearchParams(location.search).get("theme");
+    var t=(q==="light"||q==="dark")?q:(localStorage.getItem("rr-theme")||"dark");
+    document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
+</script>
+<title>Rana Rabee · Robotics &amp; Systems Engineering</title>
+<meta name="description" content="Rana Rabee, Computer Engineering student specialising in robotics. Embedded C, assembly, operating systems, computer vision and XR.">
+<meta name="theme-color" content="#0A0611">
+<meta property="og:title" content="Rana Rabee · Robotics &amp; Systems Engineering">
+<meta property="og:description" content="Computer Engineering student working from the metal up: embedded C, assembly, operating systems, computer vision and XR.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23201736'/%3E%3Ccircle cx='11.5' cy='14' r='2.8' fill='%23FF7E9E'/%3E%3Ccircle cx='20.5' cy='14' r='2.8' fill='%23FF7E9E'/%3E%3Cpath d='M11 21q5 4 10 0' stroke='%2354D8C6' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="stars" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i></span>Rana Rabee</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#stack">Toolbox</a>
+    <a class="gh" href="https://github.com/ranarabea" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    <button id="theme" class="theme" type="button" aria-label="Switch between dark and light theme">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g class="sun"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 4.5v-2M12 21.5v-2M4.5 12h-2M21.5 12h-2M6.7 6.7 5.3 5.3M18.7 18.7l-1.4-1.4M6.7 17.3l-1.4 1.4M18.7 5.3l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g><path class="moon" d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Robotics · Systems · Embedded</p>
+      <h1>Rana <em>Rabee</em></h1>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="lead">Computer Engineering student. I build things that sense, decide and move, and I like working from the metal up: digital logic, operating systems, embedded C and the software on top.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See the work <span aria-hidden="true">→</span></a>
+        <a class="btn" href="https://github.com/ranarabea" target="_blank" rel="noopener">github.com/ranarabea</a>
+      </div>
+      <dl class="stats" id="stats">
+        <div class="c1"><dt>Projects</dt><dd id="stat-repos">…</dd></div>
+        <div class="c2"><dt>Languages</dt><dd id="stat-langs">…</dd></div>
+        <div class="c3"><dt>Latest activity</dt><dd id="stat-updated">…</dd></div>
+      </dl>
+    </div>
+    <div class="hero-art" id="heroArt">
+      <div class="scene scene-dark" role="img" aria-label="Illustrated robotics workshop: a rover driving along the bench, a drone hovering, a robot arm at work and a scope showing a signal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="636 52 520 310" aria-hidden="true" focusable="false">
+<defs>
+ <radialGradient id="skydark" cx="72%" cy="30%" r="88%">
+   <stop offset="0" stop-color="#191026"/><stop offset="1" stop-color="#0A0611"/>
+ </radialGradient>
+ <linearGradient id="benchdark" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" stop-color="#A78BE0" stop-opacity=".18"/>
+   <stop offset="1" stop-color="#FF7E9E" stop-opacity=".22"/>
+ </linearGradient>
+ <radialGradient id="lampdark">
+   <stop offset="0" stop-color="#F3C05C" stop-opacity=".33"/>
+   <stop offset="1" stop-color="#F3C05C" stop-opacity="0"/>
+ </radialGradient>
+ <filter id="softdark" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<g fill="#352947">
+<circle cx="672" cy="88" r="1.9"/>
+<circle cx="726" cy="88" r="1.9"/>
+<circle cx="780" cy="88" r="1.9"/>
+<circle cx="834" cy="88" r="1.9"/>
+<circle cx="888" cy="88" r="1.9"/>
+<circle cx="942" cy="88" r="1.9"/>
+<circle cx="996" cy="88" r="1.9"/>
+<circle cx="1050" cy="88" r="1.9"/>
+<circle cx="1104" cy="88" r="1.9"/>
+<circle cx="672" cy="150" r="1.9"/>
+<circle cx="726" cy="150" r="1.9"/>
+<circle cx="780" cy="150" r="1.9"/>
+<circle cx="834" cy="150" r="1.9"/>
+<circle cx="888" cy="150" r="1.9"/>
+<circle cx="942" cy="150" r="1.9"/>
+<circle cx="996" cy="150" r="1.9"/>
+<circle cx="1050" cy="150" r="1.9"/>
+<circle cx="1104" cy="150" r="1.9"/>
+<circle cx="672" cy="212" r="1.9"/>
+<circle cx="726" cy="212" r="1.9"/>
+<circle cx="780" cy="212" r="1.9"/>
+<circle cx="834" cy="212" r="1.9"/>
+<circle cx="888" cy="212" r="1.9"/>
+<circle cx="942" cy="212" r="1.9"/>
+<circle cx="996" cy="212" r="1.9"/>
+<circle cx="1050" cy="212" r="1.9"/>
+<circle cx="1104" cy="212" r="1.9"/>
+<circle cx="672" cy="274" r="1.9"/>
+<circle cx="726" cy="274" r="1.9"/>
+<circle cx="780" cy="274" r="1.9"/>
+<circle cx="834" cy="274" r="1.9"/>
+<circle cx="888" cy="274" r="1.9"/>
+<circle cx="942" cy="274" r="1.9"/>
+<circle cx="996" cy="274" r="1.9"/>
+<circle cx="1050" cy="274" r="1.9"/>
+<circle cx="1104" cy="274" r="1.9"/>
+</g>
+<ellipse cx="1044" cy="256" rx="132" ry="122" fill="#F3C05C" opacity=".17" filter="url(#softdark)" style="animation:pulse 5.5s ease-in-out infinite"/>
+<ellipse cx="1010" cy="150" rx="120" ry="110" fill="#FF7E9E" opacity=".10" filter="url(#softdark)"/>
+<rect x="666" y="86" width="188" height="104" rx="10" fill="#EDE6F6" opacity=".08" stroke="#EDE6F6" stroke-width="1.6" stroke-opacity=".55"/>
+<rect x="676" y="96" width="168" height="84" rx="6" fill="none" stroke="#54D8C6" stroke-width="1" stroke-opacity=".35"/>
+<path d="M676 138 h30 l10-22 12 40 10-30 8 14 h26 l12 18 10-34 10 26 8-12 h32" fill="none" stroke="#54D8C6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="240 240" style="animation:flow 1.7s linear infinite"/>
+<circle cx="700" cy="176" r="3" fill="#FF7E9E" style="animation:pulse 1.8s ease-in-out infinite"/>
+<g transform="translate(700 268)"><path d="M40.0,0.0 L29.7,8.7 L33.7,21.6 L20.3,23.4 L16.6,36.4 L4.4,30.7 L-5.7,39.6 L-12.9,28.2 L-26.2,30.2 L-26.1,16.8 L-38.4,11.3 L-31.0,0.0 L-38.4,-11.3 L-26.1,-16.8 L-26.2,-30.2 L-12.9,-28.2 L-5.7,-39.6 L4.4,-30.7 L16.6,-36.4 L20.3,-23.4 L33.7,-21.6 L29.7,-8.7 Z" fill="none" stroke="#F3C05C" stroke-width="1.6" opacity=".8" class="spin" style="animation-duration:34s"/>
+<circle r="13" fill="none" stroke="#F3C05C" stroke-width="1.4" opacity=".55"/><circle r="2.6" fill="#FF7E9E"/></g>
+<g class="float" style="animation-duration:6s">
+<g transform="translate(1074 118)">
+  <rect x="-26" y="-12" width="52" height="24" rx="9" fill="#201736" stroke="#EDE6F6" stroke-width="2"/>
+  <circle cx="0" cy="0" r="4" fill="#FF7E9E"/>
+  <g stroke="#EDE6F6" stroke-width="2"><path d="M-26 -6 L-52 -20"/><path d="M26 -6 L52 -20"/></g>
+  <g stroke="#54D8C6" stroke-width="2.2" stroke-linecap="round" opacity=".9">
+    <path d="M-64 -22 h24" style="animation:pulse 0.26s ease-in-out infinite"/>
+    <path d="M40 -22 h24" style="animation:pulse 0.26s ease-in-out infinite .13s"/>
+  </g>
+  <circle cx="-52" cy="-22" r="2.4" fill="#54D8C6"/><circle cx="52" cy="-22" r="2.4" fill="#54D8C6"/>
+</g></g>
+<path d="M636 352 H1156" stroke="#EDE6F6" stroke-width="2.4" stroke-opacity=".45"/>
+<rect x="636" y="352" width="520" height="10" fill="url(#benchdark)"/>
+<g style="animation:drive 7.5s cubic-bezier(.45,0,.55,1) infinite">
+<path d="M846 300 v-26" stroke="#EDE6F6" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="846" cy="270" r="4.6" fill="#FF7E9E" style="animation:pulse 2s ease-in-out infinite"/>
+<circle cx="846" cy="270" r="12" fill="none" stroke="#FF7E9E" stroke-width="1.2" opacity=".5"/>
+<rect x="812" y="298" width="150" height="34" rx="12" fill="#201736" stroke="#EDE6F6" stroke-width="2.4"/>
+<rect x="846" y="272" width="82" height="30" rx="13" fill="#201736" stroke="#EDE6F6" stroke-width="2.2"/>
+<ellipse class="eye" cx="870" cy="286" rx="5.6" ry="5.6" fill="#FF7E9E"/>
+<ellipse class="eye" cx="904" cy="286" rx="5.6" ry="5.6" fill="#FF7E9E" style="animation-delay:.14s"/>
+<path d="M880 296 q9 6 18 0" fill="none" stroke="#A78BE0" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+<circle cx="836" cy="316" r="4" fill="#54D8C6" style="animation:pulse 1.6s ease-in-out infinite"/>
+<g stroke="#54D8C6" stroke-width="1.6" fill="none" opacity=".55">
+  <path d="M930 280 a22 22 0 0 1 0 30" stroke-dasharray="4 6" style="animation:flow 1.1s linear infinite"/>
+  <path d="M944 272 a34 34 0 0 1 0 46" stroke-dasharray="4 8" style="animation:flow 1.1s linear infinite .25s"/>
+</g>
+<g class="spin"><circle cx="842" cy="334" r="15" fill="none" stroke="#EDE6F6" stroke-width="2.6"/><g stroke="#FF7E9E" stroke-width="1.8" opacity=".85"><path d="M851.0 334.0 L833.0 334.0"/><path d="M846.5 341.8 L837.5 326.2"/><path d="M837.5 341.8 L846.5 326.2"/></g><circle cx="842" cy="334" r="4" fill="#EDE6F6"/></g>
+<g class="spin"><circle cx="934" cy="334" r="15" fill="none" stroke="#EDE6F6" stroke-width="2.6"/><g stroke="#FF7E9E" stroke-width="1.8" opacity=".85"><path d="M943.0 334.0 L925.0 334.0"/><path d="M938.5 341.8 L929.5 326.2"/><path d="M929.5 341.8 L938.5 326.2"/></g><circle cx="934" cy="334" r="4" fill="#EDE6F6"/></g>
+<path d="M902 286 L964 258 A64 64 0 0 1 964 314 Z" fill="#FF7E9E" opacity=".16" style="animation:sweep 3.2s linear infinite;transform-origin:902px 286px"/>
+</g>
+<path d="M636 336 H820" stroke="#54D8C6" stroke-width="1.6" stroke-dasharray="10 14" opacity=".5" style="animation:carry 1.4s linear infinite"/>
+<g style="animation:work 5s cubic-bezier(.5,0,.5,1) infinite;transform-origin:1052px 352px">
+<path d="M1052 352 v-42" stroke="#EDE6F6" stroke-width="9" stroke-linecap="round"/>
+<path d="M1052 310 L1086 272" stroke="#EDE6F6" stroke-width="8" stroke-linecap="round"/>
+<g class="wave" style="transform-origin:1086px 272px">
+  <path d="M1086 272 L1042 240" stroke="#EDE6F6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M1042 240 l-16 -6" stroke="#FF7E9E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1042 240 l-14 10" stroke="#FF7E9E" stroke-width="4" stroke-linecap="round"/>
+</g>
+<circle cx="1052" cy="310" r="7" fill="#201736" stroke="#EDE6F6" stroke-width="2"/>
+<circle cx="1086" cy="272" r="6" fill="#201736" stroke="#EDE6F6" stroke-width="2"/>
+<circle cx="1086" cy="272" r="2.4" fill="#54D8C6"/>
+</g>
+<circle cx="700" cy="320" r="2.6" fill="#A78BE0" opacity="0" style="animation:rise 6s linear infinite 0s"/>
+<circle cx="760" cy="300" r="2.6" fill="#A78BE0" opacity="0" style="animation:rise 6s linear infinite 1.2s"/>
+<circle cx="1000" cy="320" r="2.6" fill="#A78BE0" opacity="0" style="animation:rise 6s linear infinite 2.1s"/>
+<circle cx="960" cy="250" r="2.6" fill="#A78BE0" opacity="0" style="animation:rise 6s linear infinite 3s"/>
+</svg>
+      </div>
+      <div class="scene scene-light" role="img" aria-label="Illustrated robotics workshop: a rover driving along the bench, a drone hovering, a robot arm at work and a scope showing a signal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="636 52 520 310" aria-hidden="true" focusable="false">
+<defs>
+ <radialGradient id="skylight" cx="72%" cy="30%" r="88%">
+   <stop offset="0" stop-color="#FFF7F1"/><stop offset="1" stop-color="#FBE6EC"/>
+ </radialGradient>
+ <linearGradient id="benchlight" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" stop-color="#6A479B" stop-opacity=".18"/>
+   <stop offset="1" stop-color="#DE4F73" stop-opacity=".22"/>
+ </linearGradient>
+ <radialGradient id="lamplight">
+   <stop offset="0" stop-color="#E3A233" stop-opacity=".33"/>
+   <stop offset="1" stop-color="#E3A233" stop-opacity="0"/>
+ </radialGradient>
+ <filter id="softlight" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<g fill="#EAD9DF">
+<circle cx="672" cy="88" r="1.9"/>
+<circle cx="726" cy="88" r="1.9"/>
+<circle cx="780" cy="88" r="1.9"/>
+<circle cx="834" cy="88" r="1.9"/>
+<circle cx="888" cy="88" r="1.9"/>
+<circle cx="942" cy="88" r="1.9"/>
+<circle cx="996" cy="88" r="1.9"/>
+<circle cx="1050" cy="88" r="1.9"/>
+<circle cx="1104" cy="88" r="1.9"/>
+<circle cx="672" cy="150" r="1.9"/>
+<circle cx="726" cy="150" r="1.9"/>
+<circle cx="780" cy="150" r="1.9"/>
+<circle cx="834" cy="150" r="1.9"/>
+<circle cx="888" cy="150" r="1.9"/>
+<circle cx="942" cy="150" r="1.9"/>
+<circle cx="996" cy="150" r="1.9"/>
+<circle cx="1050" cy="150" r="1.9"/>
+<circle cx="1104" cy="150" r="1.9"/>
+<circle cx="672" cy="212" r="1.9"/>
+<circle cx="726" cy="212" r="1.9"/>
+<circle cx="780" cy="212" r="1.9"/>
+<circle cx="834" cy="212" r="1.9"/>
+<circle cx="888" cy="212" r="1.9"/>
+<circle cx="942" cy="212" r="1.9"/>
+<circle cx="996" cy="212" r="1.9"/>
+<circle cx="1050" cy="212" r="1.9"/>
+<circle cx="1104" cy="212" r="1.9"/>
+<circle cx="672" cy="274" r="1.9"/>
+<circle cx="726" cy="274" r="1.9"/>
+<circle cx="780" cy="274" r="1.9"/>
+<circle cx="834" cy="274" r="1.9"/>
+<circle cx="888" cy="274" r="1.9"/>
+<circle cx="942" cy="274" r="1.9"/>
+<circle cx="996" cy="274" r="1.9"/>
+<circle cx="1050" cy="274" r="1.9"/>
+<circle cx="1104" cy="274" r="1.9"/>
+</g>
+<ellipse cx="1044" cy="256" rx="132" ry="122" fill="#E3A233" opacity=".17" filter="url(#softlight)" style="animation:pulse 5.5s ease-in-out infinite"/>
+<ellipse cx="1010" cy="150" rx="120" ry="110" fill="#DE4F73" opacity=".10" filter="url(#softlight)"/>
+<rect x="666" y="86" width="188" height="104" rx="10" fill="#463C54" opacity=".08" stroke="#463C54" stroke-width="1.6" stroke-opacity=".55"/>
+<rect x="676" y="96" width="168" height="84" rx="6" fill="none" stroke="#26998C" stroke-width="1" stroke-opacity=".35"/>
+<path d="M676 138 h30 l10-22 12 40 10-30 8 14 h26 l12 18 10-34 10 26 8-12 h32" fill="none" stroke="#26998C" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="240 240" style="animation:flow 1.7s linear infinite"/>
+<circle cx="700" cy="176" r="3" fill="#DE4F73" style="animation:pulse 1.8s ease-in-out infinite"/>
+<g transform="translate(700 268)"><path d="M40.0,0.0 L29.7,8.7 L33.7,21.6 L20.3,23.4 L16.6,36.4 L4.4,30.7 L-5.7,39.6 L-12.9,28.2 L-26.2,30.2 L-26.1,16.8 L-38.4,11.3 L-31.0,0.0 L-38.4,-11.3 L-26.1,-16.8 L-26.2,-30.2 L-12.9,-28.2 L-5.7,-39.6 L4.4,-30.7 L16.6,-36.4 L20.3,-23.4 L33.7,-21.6 L29.7,-8.7 Z" fill="none" stroke="#E3A233" stroke-width="1.6" opacity=".8" class="spin" style="animation-duration:34s"/>
+<circle r="13" fill="none" stroke="#E3A233" stroke-width="1.4" opacity=".55"/><circle r="2.6" fill="#DE4F73"/></g>
+<g class="float" style="animation-duration:6s">
+<g transform="translate(1074 118)">
+  <rect x="-26" y="-12" width="52" height="24" rx="9" fill="#FFFFFF" stroke="#463C54" stroke-width="2"/>
+  <circle cx="0" cy="0" r="4" fill="#DE4F73"/>
+  <g stroke="#463C54" stroke-width="2"><path d="M-26 -6 L-52 -20"/><path d="M26 -6 L52 -20"/></g>
+  <g stroke="#26998C" stroke-width="2.2" stroke-linecap="round" opacity=".9">
+    <path d="M-64 -22 h24" style="animation:pulse 0.26s ease-in-out infinite"/>
+    <path d="M40 -22 h24" style="animation:pulse 0.26s ease-in-out infinite .13s"/>
+  </g>
+  <circle cx="-52" cy="-22" r="2.4" fill="#26998C"/><circle cx="52" cy="-22" r="2.4" fill="#26998C"/>
+</g></g>
+<path d="M636 352 H1156" stroke="#463C54" stroke-width="2.4" stroke-opacity=".45"/>
+<rect x="636" y="352" width="520" height="10" fill="url(#benchlight)"/>
+<g style="animation:drive 7.5s cubic-bezier(.45,0,.55,1) infinite">
+<path d="M846 300 v-26" stroke="#463C54" stroke-width="2" stroke-opacity=".6"/>
+<circle cx="846" cy="270" r="4.6" fill="#DE4F73" style="animation:pulse 2s ease-in-out infinite"/>
+<circle cx="846" cy="270" r="12" fill="none" stroke="#DE4F73" stroke-width="1.2" opacity=".5"/>
+<rect x="812" y="298" width="150" height="34" rx="12" fill="#FFFFFF" stroke="#463C54" stroke-width="2.4"/>
+<rect x="846" y="272" width="82" height="30" rx="13" fill="#FFFFFF" stroke="#463C54" stroke-width="2.2"/>
+<ellipse class="eye" cx="870" cy="286" rx="5.6" ry="5.6" fill="#DE4F73"/>
+<ellipse class="eye" cx="904" cy="286" rx="5.6" ry="5.6" fill="#DE4F73" style="animation-delay:.14s"/>
+<path d="M880 296 q9 6 18 0" fill="none" stroke="#6A479B" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+<circle cx="836" cy="316" r="4" fill="#26998C" style="animation:pulse 1.6s ease-in-out infinite"/>
+<g stroke="#26998C" stroke-width="1.6" fill="none" opacity=".55">
+  <path d="M930 280 a22 22 0 0 1 0 30" stroke-dasharray="4 6" style="animation:flow 1.1s linear infinite"/>
+  <path d="M944 272 a34 34 0 0 1 0 46" stroke-dasharray="4 8" style="animation:flow 1.1s linear infinite .25s"/>
+</g>
+<g class="spin"><circle cx="842" cy="334" r="15" fill="none" stroke="#463C54" stroke-width="2.6"/><g stroke="#DE4F73" stroke-width="1.8" opacity=".85"><path d="M851.0 334.0 L833.0 334.0"/><path d="M846.5 341.8 L837.5 326.2"/><path d="M837.5 341.8 L846.5 326.2"/></g><circle cx="842" cy="334" r="4" fill="#463C54"/></g>
+<g class="spin"><circle cx="934" cy="334" r="15" fill="none" stroke="#463C54" stroke-width="2.6"/><g stroke="#DE4F73" stroke-width="1.8" opacity=".85"><path d="M943.0 334.0 L925.0 334.0"/><path d="M938.5 341.8 L929.5 326.2"/><path d="M929.5 341.8 L938.5 326.2"/></g><circle cx="934" cy="334" r="4" fill="#463C54"/></g>
+<path d="M902 286 L964 258 A64 64 0 0 1 964 314 Z" fill="#DE4F73" opacity=".16" style="animation:sweep 3.2s linear infinite;transform-origin:902px 286px"/>
+</g>
+<path d="M636 336 H820" stroke="#26998C" stroke-width="1.6" stroke-dasharray="10 14" opacity=".5" style="animation:carry 1.4s linear infinite"/>
+<g style="animation:work 5s cubic-bezier(.5,0,.5,1) infinite;transform-origin:1052px 352px">
+<path d="M1052 352 v-42" stroke="#463C54" stroke-width="9" stroke-linecap="round"/>
+<path d="M1052 310 L1086 272" stroke="#463C54" stroke-width="8" stroke-linecap="round"/>
+<g class="wave" style="transform-origin:1086px 272px">
+  <path d="M1086 272 L1042 240" stroke="#463C54" stroke-width="7" stroke-linecap="round"/>
+  <path d="M1042 240 l-16 -6" stroke="#DE4F73" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1042 240 l-14 10" stroke="#DE4F73" stroke-width="4" stroke-linecap="round"/>
+</g>
+<circle cx="1052" cy="310" r="7" fill="#FFFFFF" stroke="#463C54" stroke-width="2"/>
+<circle cx="1086" cy="272" r="6" fill="#FFFFFF" stroke="#463C54" stroke-width="2"/>
+<circle cx="1086" cy="272" r="2.4" fill="#26998C"/>
+</g>
+<circle cx="700" cy="320" r="2.6" fill="#6A479B" opacity="0" style="animation:rise 6s linear infinite 0s"/>
+<circle cx="760" cy="300" r="2.6" fill="#6A479B" opacity="0" style="animation:rise 6s linear infinite 1.2s"/>
+<circle cx="1000" cy="320" r="2.6" fill="#6A479B" opacity="0" style="animation:rise 6s linear infinite 2.1s"/>
+<circle cx="960" cy="250" r="2.6" fill="#6A479B" opacity="0" style="animation:rise 6s linear infinite 3s"/>
+</svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="section-head">
+      <p class="kicker k-coral">About</p>
+      <h2 class="reveal">Questions about how systems actually behave</h2>
+    </div>
+    <div class="two-col">
+      <p class="reveal">I'm a Computer Engineering student with a robotics specialisation. Most of what I build starts with a question: how a scheduler orders processes, how a CPU executes one instruction, how a small robot decides it is about to drive off the edge of a table.</p>
+      <p class="reveal" style="--i:1">That curiosity runs through the work below: assembly and OS labs, an autonomous car, an XR environment for computer architecture and computer vision on medical images. Right now I'm also contributing to a private team project on platform and security tooling.</p>
+    </div>
+    <div class="focus">
+      <article class="focus-card reveal f-coral" style="--i:0">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="12" width="24" height="24" rx="5"/><path d="M18 6v6M24 6v6M30 6v6M18 36v6M24 36v6M30 36v6M6 18h6M6 24h6M6 30h6M36 18h6M36 24h6M36 30h6"/><circle class="pulse" cx="24" cy="24" r="3.5"/></svg>
+        <h3>Systems &amp; low level</h3>
+        <p>Operating system internals, scheduling and synchronisation, computer architecture, 8086 assembly.</p>
+      </article>
+      <article class="focus-card reveal f-teal" style="--i:1">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="22" width="30" height="14" rx="6"/><circle class="spin" cx="17" cy="38" r="5"/><circle class="spin" cx="31" cy="38" r="5"/><path d="M24 22v-8"/><circle class="pulse" cx="24" cy="11" r="3"/></svg>
+        <h3>Robotics &amp; embedded</h3>
+        <p>Sensors, motor control, line following, obstacle and edge detection, real-time behaviour on microcontrollers.</p>
+      </article>
+      <article class="focus-card reveal f-amber" style="--i:2">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24c6-9 12-13 18-13s12 4 18 13c-6 9-12 13-18 13S12 33 6 24Z"/><circle cx="24" cy="24" r="6"/><path class="scan" d="M10 24h28"/></svg>
+        <h3>Perception &amp; AI</h3>
+        <p>Computer vision, pattern recognition and classical image processing pipelines.</p>
+      </article>
+      <article class="focus-card reveal f-violet" style="--i:3">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 20c0-4 3-7 7-7h22c4 0 7 3 7 7v6c0 3-2 5-5 5h-5l-4-4h-8l-4 4h-5c-3 0-5-2-5-5Z"/><circle class="pulse" cx="16" cy="21" r="2.5"/><circle class="pulse" cx="32" cy="21" r="2.5"/></svg>
+        <h3>Immersive &amp; interactive</h3>
+        <p>XR development in Unity, spatial interaction and logic-driven experiences.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="section-head">
+      <p class="kicker k-teal">Work</p>
+      <h2 class="reveal">Projects, straight from GitHub</h2>
+      <p class="note reveal">This list reads my public repositories live, so anything new I publish shows up here on its own.</p>
+    </div>
+    <div class="filters reveal" id="filters" role="group" aria-label="Filter projects by language"></div>
+    <div class="grid" id="grid" aria-live="polite">
+      <p class="loading">Loading repositories…</p>
+    </div>
+    <p class="fineprint">Card artwork is illustration, not screenshots. Titles and descriptions come from each repository.</p>
+  </section>
+
+  <section id="stack" class="section">
+    <div class="section-head">
+      <p class="kicker k-amber">Toolbox</p>
+      <h2 class="reveal">What's on the bench</h2>
+    </div>
+    <ul class="chips">
+      <li class="reveal t-coral" style="--i:0">C</li><li class="reveal t-teal" style="--i:1">C++</li><li class="reveal t-amber" style="--i:2">Python</li><li class="reveal t-violet" style="--i:3">Java</li>
+      <li class="reveal t-coral" style="--i:4">Assembly 8086</li><li class="reveal t-teal" style="--i:5">Linux</li><li class="reveal t-amber" style="--i:6">Unity XR</li><li class="reveal t-violet" style="--i:7">OpenCV</li>
+      <li class="reveal t-coral" style="--i:8">NumPy</li><li class="reveal t-teal" style="--i:9">HTML</li><li class="reveal t-amber" style="--i:10">CSS</li><li class="reveal t-violet" style="--i:11">JavaScript</li><li class="reveal t-coral" style="--i:12">Git</li>
+    </ul>
+    <div class="now reveal">
+      <p class="kicker k-coral">Currently</p>
+      <p>Contributing to a private team project: an evidence-driven security platform with a Python and FastAPI backend and a React front end. My area is platform, security and integrations, which means Docker builds, CI security checks and the glue between services.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <svg class="divider" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12h1200" class="d-base"/><path d="M0 12h1200" class="d-flow"/></svg>
+    <p>Open to robotics, embedded and systems work. The best way to reach me is on <a href="https://github.com/ranarabea" target="_blank" rel="noopener">GitHub</a>.</p>
+    <p class="fineprint">Rana Rabee · Built as a static site. No trackers.</p>
+  </footer>
+
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>
